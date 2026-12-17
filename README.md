@@ -62,6 +62,44 @@ as failures. A dependency counts as weak when its repository scores below 4 or a
 version used here has a public advisory. A root is only compared in the
 correlation when it has at least 5 scored dependencies.
 
+## What it found
+
+This is one snapshot, taken on 17 December 2026: 40 roots, 456 dependency
+edges, 337 distinct dependency versions, and 234 distinct repositories queried
+in the Scorecard API, 190 of which have a scan. The full report, with the
+tables, the robustness checks and the limitations, is in
+[`report/FINDINGS.md`](report/FINDINGS.md).
+
+**1. Common gaps.** Among the 190 repositories with Scorecard data, the checks
+that fail most often are CII-Best-Practices (96.8%), Branch-Protection (90.5%),
+Fuzzing (82.0%) and SAST (71.4%). Comparing roots only, the widest gap between
+ecosystems in this sample is Fuzzing: 94.4% of the 18 npm roots fail it, against
+13.3% of the 15 PyPI roots. With this many roots that is a lead, not a result.
+
+**2. Hidden dependency risk.** Eleven roots had both a Scorecard score and at
+least five scored dependencies. The median one had 50% of its scored
+dependencies below 4, and all five roots scoring 7 or higher depend on at least
+one low-scoring repository. The correlation between a root's own score and the
+share of its low-scoring dependencies is -0.01 at that cut-off (permutation
+p = 0.99) and -0.94 with six roots at ten dependencies. The sample is too small
+for those two numbers to agree, so the honest answer here is that this run
+cannot say.
+
+**3. Shared weak points.** 74 dependency repositories count as weak, and they
+carry 112 dependency edges across the 40 roots. Six of them are reached by three
+or more roots, the widest by four. Half of the weak edges sit in 22 of the 74
+weak repositories (29.7%), against 56 of 74 repositories (27.3%) for all
+dependency edges, so weak edges are about as spread out as dependency edges in
+general rather than concentrated in a few shared packages.
+
+**What is missing.** 44 of the 234 repositories queried have no Scorecard scan
+at all. 112 of the 456 edges point to a package version with no GitHub
+repository, so they carry no score. No dependency version in the sample carries
+a public OSV advisory, because the sample pins current releases; 60 of the 330
+dependency packages do have an advisory on some version, which is the dimension
+this design hides. Each of these gaps is counted in the report instead of being
+filled in.
+
 ## Layout
 
 ```
