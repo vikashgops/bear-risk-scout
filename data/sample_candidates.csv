@@ -1,0 +1,114 @@
+ecosystem,package,downloads,download_window,download_rank,version,dependency_nodes,graph_resolved,selected
+npm,express,228528396,2026-12-10..2026-12-16,26,5.3.0,67,yes,yes
+npm,react,298691392,2026-12-10..2026-12-16,20,19.3.1,0,yes,no
+npm,lodash,221516647,2026-12-10..2026-12-16,27,4.18.1,0,yes,no
+npm,axios,157645875,2026-12-10..2026-12-16,34,1.22.0,28,yes,yes
+npm,next,96628899,2026-12-10..2026-12-16,39,,,,
+npm,react-dom,282807634,2026-12-10..2026-12-16,21,19.3.1,1,yes,yes
+npm,typescript,494819278,2026-12-10..2026-12-16,9,7.0.2,20,yes,yes
+npm,webpack,78462943,2026-12-10..2026-12-16,43,,,,
+npm,chalk,708451071,2026-12-10..2026-12-16,5,6.0.1,0,yes,no
+npm,debug,1043961182,2026-12-10..2026-12-16,2,4.4.3,1,yes,yes
+npm,moment,55362526,2026-12-10..2026-12-16,45,,,,
+npm,request,14083338,2026-12-10..2026-12-16,54,,,,
+npm,async,161645864,2026-12-10..2026-12-16,32,3.2.6,0,yes,no
+npm,bluebird,91363410,2026-12-10..2026-12-16,41,,,,
+npm,commander,871646447,2026-12-10..2026-12-16,3,15.1.0,0,yes,no
+npm,yargs,424969198,2026-12-10..2026-12-16,14,18.2.1,14,yes,yes
+npm,fs-extra,342934638,2026-12-10..2026-12-16,16,11.4.1,3,yes,yes
+npm,glob,583663569,2026-12-10..2026-12-16,6,14.0.9,7,yes,yes
+npm,minimist,255304820,2026-12-10..2026-12-16,23,1.2.8,0,yes,no
+npm,uuid,405374935,2026-12-10..2026-12-16,15,14.0.3,0,yes,no
+npm,dotenv,319535748,2026-12-10..2026-12-16,19,18.0.10,0,yes,no
+npm,eslint,228692248,2026-12-10..2026-12-16,25,10.17.0,75,yes,yes
+npm,jest,65666153,2026-12-10..2026-12-16,44,,,,
+npm,mongoose,9273999,2026-12-10..2026-12-16,55,,,,
+npm,socket.io,27749690,2026-12-10..2026-12-16,49,,,,
+npm,vue,28762864,2026-12-10..2026-12-16,48,,,,
+npm,rxjs,159894747,2026-12-10..2026-12-16,33,7.8.2,1,yes,yes
+npm,zod,516091698,2026-12-10..2026-12-16,8,4.6.7,0,yes,no
+npm,tailwindcss,203512293,2026-12-10..2026-12-16,29,4.3.5,0,yes,no
+npm,prettier,210613546,2026-12-10..2026-12-16,28,3.10.2,0,yes,no
+npm,node-fetch,332358278,2026-12-10..2026-12-16,17,3.3.2,5,yes,yes
+npm,semver,1303438033,2026-12-10..2026-12-16,1,7.8.6,0,yes,no
+npm,cheerio,39831101,2026-12-10..2026-12-16,47,,,,
+npm,body-parser,230518164,2026-12-10..2026-12-16,24,2.4.0,42,yes,yes
+npm,cors,141618949,2026-12-10..2026-12-16,35,2.8.6,2,yes,yes
+npm,jsonwebtoken,92222579,2026-12-10..2026-12-16,40,,,,
+npm,bcrypt,8945960,2026-12-10..2026-12-16,56,,,,
+npm,pg,117339518,2026-12-10..2026-12-16,37,,,,
+npm,redis,24689691,2026-12-10..2026-12-16,51,,,,
+npm,ws,486889134,2026-12-10..2026-12-16,10,6.2.8,1,yes,yes
+npm,graphql,80787403,2026-12-10..2026-12-16,42,,,,
+npm,prisma,27472844,2026-12-10..2026-12-16,50,,,,
+npm,sequelize,4751793,2026-12-10..2026-12-16,58,,,,
+npm,form-data,268271159,2026-12-10..2026-12-16,22,4.0.7,22,yes,yes
+npm,underscore,48892089,2026-12-10..2026-12-16,46,,,,
+npm,ramda,18326446,2026-12-10..2026-12-16,52,,,,
+npm,jquery,15966077,2026-12-10..2026-12-16,53,,,,
+npm,bootstrap,8764502,2026-12-10..2026-12-16,57,,,,
+npm,dayjs,125127530,2026-12-10..2026-12-16,36,,,,
+npm,nanoid,434785517,2026-12-10..2026-12-16,13,6.0.2,0,yes,no
+npm,ajv,583243946,2026-12-10..2026-12-16,7,8.20.0,4,yes,yes
+npm,postcss,474406320,2026-12-10..2026-12-16,12,8.5.35,3,yes,yes
+npm,vite,322141710,2026-12-10..2026-12-16,18,8.4.2,41,yes,yes
+npm,rollup,181348830,2026-12-10..2026-12-16,31,4.70.2,28,yes,yes
+npm,esbuild,479396265,2026-12-10..2026-12-16,11,0.28.2,26,yes,yes
+npm,tslib,744917093,2026-12-10..2026-12-16,4,2.9.1,0,yes,no
+npm,clsx,190643224,2026-12-10..2026-12-16,30,2.1.1,0,yes,no
+npm,immer,103635136,2026-12-10..2026-12-16,38,,,,
+pypi,requests,1499791296,last 30 days,8,2.34.2,4,yes,yes
+pypi,urllib3,1617841707,last 30 days,6,2.8.0,0,yes,no
+pypi,certifi,1791719909,last 30 days,5,2026.11.20,0,yes,no
+pypi,setuptools,1116773653,last 30 days,16,84.2.1,0,yes,no
+pypi,wheel,384417420,last 30 days,41,0.48.0,1,yes,yes
+pypi,numpy,1178394679,last 30 days,14,2.5.5,0,yes,no
+pypi,pandas,746841266,last 30 days,25,3.1.2,3,yes,yes
+pypi,flask,162381550,last 30 days,48,,,,
+pypi,django,55176378,last 30 days,52,,,,
+pypi,click,1172669099,last 30 days,15,8.5.1,0,yes,no
+pypi,pyyaml,1465404627,last 30 days,9,6.0.4,0,yes,no
+pypi,six,975620627,last 30 days,19,1.17.0,0,yes,no
+pypi,python-dateutil,1256702747,last 30 days,13,4.0.0,1,yes,yes
+pypi,jinja2,717651454,last 30 days,28,3.1.6,1,yes,yes
+pypi,markupsafe,867180153,last 30 days,22,3.0.4,0,yes,no
+pypi,werkzeug,236905378,last 30 days,46,,,,
+pypi,sqlalchemy,474048453,last 30 days,35,2.1.10,1,yes,yes
+pypi,pydantic,1292119178,last 30 days,11,2.14.4,4,yes,yes
+pypi,fastapi,582409258,last 30 days,33,0.168.0,10,yes,yes
+pypi,uvicorn,777673870,last 30 days,24,0.56.0,2,yes,yes
+pypi,httpx,923772359,last 30 days,21,0.29.0,6,yes,yes
+pypi,aiohttp,586929895,last 30 days,32,3.14.5,8,yes,yes
+pypi,boto3,2404027443,last 30 days,1,1.44.23,6,yes,yes
+pypi,botocore,938864116,last 30 days,20,1.44.23,4,yes,yes
+pypi,pytest,1049056469,last 30 days,17,9.2.0,4,yes,yes
+pypi,packaging,2169391238,last 30 days,2,26.4.0,0,yes,no
+pypi,idna,1819289966,last 30 days,4,3.22.0,0,yes,no
+pypi,charset-normalizer,1603862592,last 30 days,7,3.5.3,0,yes,no
+pypi,protobuf,831000467,last 30 days,23,7.37.0,0,yes,no
+pypi,grpcio,399235272,last 30 days,39,1.86.0,1,yes,yes
+pypi,matplotlib,212301424,last 30 days,47,,,,
+pypi,scipy,454115417,last 30 days,36,1.18.1,1,yes,yes
+pypi,scikit-learn,242199662,last 30 days,45,,,,
+pypi,pillow,726227376,last 30 days,27,13.0.0,0,yes,no
+pypi,lxml,448527699,last 30 days,37,6.2.1,0,yes,no
+pypi,beautifulsoup4,344188906,last 30 days,42,4.15.0,2,yes,yes
+pypi,tqdm,527749084,last 30 days,34,4.70.1,0,yes,no
+pypi,rich,642867466,last 30 days,30,15.0.0,3,yes,yes
+pypi,typer,329133430,last 30 days,43,,,,
+pypi,psutil,434062046,last 30 days,38,7.2.2,0,yes,no
+pypi,cryptography,1458417942,last 30 days,10,51.0.1,2,yes,yes
+pypi,pygments,1274138163,last 30 days,12,2.21.0,0,yes,no
+pypi,filelock,665694998,last 30 days,29,4.5.2,0,yes,no
+pypi,fsspec,599804559,last 30 days,31,2026.9.0,0,yes,no
+pypi,platformdirs,746274009,last 30 days,26,4.14.10,0,yes,no
+pypi,typing-extensions,1865560236,last 30 days,3,4.16.0,0,yes,no
+pypi,attrs,1003642047,last 30 days,18,26.1.0,0,yes,no
+pypi,tomli,262709827,last 30 days,44,,,,
+pypi,docutils,143594573,last 30 days,49,,,,
+pypi,openpyxl,398958192,last 30 days,40,3.1.5,1,yes,yes
+pypi,plotly,64023440,last 30 days,51,,,,
+pypi,seaborn,31118304,last 30 days,55,,,,
+pypi,statsmodels,43055902,last 30 days,53,,,,
+pypi,xgboost,31554316,last 30 days,54,,,,
+pypi,transformers,118933350,last 30 days,50,,,,
