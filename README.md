@@ -1,4 +1,4 @@
-# bear-risk-scout
+# dependency-risk-map
 
 A small pipeline that measures inherited supply chain risk across npm and PyPI
 dependency trees.
